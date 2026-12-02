@@ -1,0 +1,12 @@
+.git
+.env*
+dist
+node_modules
+ref_codex
+scripts
+*.mp4
+*.mov
+*.zip
+*.log
+**/desktop.ini
+**/Thumbs.db

@@ -1,0 +1,146 @@
+{
+  "origin": "https://ciap-3-anos-dia1-2026.vercel.app",
+  "repository": "https://github.com/yandiamantinoBr/ciap-3-anos-dia1-2026",
+  "releaseTag": "dia1-2026-v1",
+  "title": "3 Anos do CIAP · Dia 1",
+  "heroKicker": "III Encontro Nacional do CIAP · Dia 1",
+  "heroHeadlineMain": "3 Anos do CIAP",
+  "heroHeadlineSub": "em construção coletiva.",
+  "heroStory": "Da reunião de planejamento estratégico e apresentação das frentes do centro à visita da Reitora da UFG, homenagens e confraternização dos pesquisadores em Goiânia.",
+  "heroDate": "01 dez. 2026",
+  "heroDateIso": "2026-12-01",
+  "heroPlace": "Goiânia, GO",
+  "description": "Cobertura audiovisual e fotográfica do Dia 1 do III Encontro Nacional · 3 Anos do CIAP/UFG (01/12/2026), em 12 filmes e galeria oficial de fotos.",
+  "cover": "/assets/capa.webp",
+  "coverAlt": "Foto coletiva oficial noturna (~55 pessoas) com a Reitora da UFG Sandramara Matias Chaves, diretoria e equipe do CIAP diante do painel LED em Goiânia.",
+  "logos": {
+    "ciap": "/assets/marcas/ciap-branca.svg",
+    "ufg": "/assets/marcas/ufg-branca.png",
+    "ciapColor": "/assets/marcas/ciap-cor.svg",
+    "ufgColor": "/assets/marcas/ufg-cor.png"
+  },
+  "institutions": [
+    {
+      "name": "CIAP",
+      "url": "https://ciap.org.br/",
+      "links": [
+        { "name": "Instagram", "url": "https://www.instagram.com/ciap.br/" },
+        { "name": "YouTube", "url": "https://www.youtube.com/@ciap_br" },
+        { "name": "LinkedIn", "url": "https://www.linkedin.com/company/ciap-ufg/" }
+      ]
+    },
+    {
+      "name": "UFG",
+      "url": "https://ufg.br/",
+      "links": [
+        { "name": "Instagram", "url": "https://www.instagram.com/ufg_oficial/" },
+        { "name": "YouTube", "url": "https://www.youtube.com/channel/UCVEN3bSdTJsYvDM0JfqerYA" },
+        { "name": "LinkedIn", "url": "https://www.linkedin.com/school/universidade-federal-de-goias/" }
+      ]
+    }
+  ],
+  "companion": {
+    "name": "3º Prêmio de Inovação (24/11/2026)",
+    "url": "https://premio-inovacao-ciap-2026.vercel.app/"
+  },
+  "creator": {
+    "name": "Yan Diamantino",
+    "links": [
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/yandiamantinobr/" },
+      { "name": "Instagram", "url": "https://www.instagram.com/yandiamantinobr/" },
+      { "name": "GitHub", "url": "https://github.com/yandiamantinoBr" }
+    ]
+  },
+  "vozes": {
+    "url": "https://vgp-site.vercel.app/",
+    "image": "/assets/vozes.webp",
+    "description": "Conversas do CIAP com quem formula e executa políticas públicas. Conheça os episódios e os territórios retratados pelo podcast.",
+    "coverAlt": "Microfone ilustrado e marca do podcast Vozes da Gestão Pública."
+  },
+  "episodes": [
+    {
+      "id": "V01",
+      "slug": "institucional-sintese",
+      "title": "Três anos de CIAP: integração, ciência e soberania digital",
+      "category": "Institucional",
+      "description": "Síntese do Dia 1: da abertura interna com mais de 50 pesquisadores às entregas do GeraPP, CORA e ChatPP, passando pelo apoio da Reitoria da UFG até a celebração da equipe."
+    },
+    {
+      "id": "V02",
+      "slug": "teaser-ambientacao",
+      "title": "Um dia inteiro de construção coletiva",
+      "category": "Bastidores",
+      "description": "Teaser visual mostrando o ritmo do Dia 1: plenária, debates nas mesas de trabalho, oficinas, cerimônia de reconhecimento e confraternização noturna."
+    },
+    {
+      "id": "V03",
+      "slug": "abertura-rede-nacional",
+      "title": "O fortalecimento de uma rede nacional",
+      "category": "Institucional",
+      "description": "Abertura do Dia 1 por Paulo Jannuzzi e Vicente Ferreira, destacando a integração de pesquisadores de diversos estados e o compromisso democrático do CIAP."
+    },
+    {
+      "id": "V04",
+      "slug": "soberania-gpus-ciar",
+      "title": "Soberania digital, GPUs e formação em rede",
+      "category": "Projetos",
+      "description": "Debate sobre infraestrutura computacional e soberania tecnológica conectado à parceria com o CIAR/UFG, apresentada pela Profa. Dra. Janice Lopes."
+    },
+    {
+      "id": "V05",
+      "slug": "oficinaspp-gerapp-fapeg",
+      "title": "OficinasPP e GeraPP: inovação que nasce na ponta",
+      "category": "Projetos",
+      "description": "Profa. Dra. Daniela Rosim apresenta as oficinas municipais e a pesquisa de campo do GeraPP/OficinasPP (financiamento FAPEG) que alimentam o ChatPP."
+    },
+    {
+      "id": "V06",
+      "slug": "depoimento-daiane-cora-chatpp",
+      "title": "CORA e ChatPP: curadoria para políticas públicas",
+      "category": "Depoimentos",
+      "description": "Depoimento da Profa. Dra. Daiane Lima da Silva (UFG Câmpus Cidade Ocidental) explicando a curadoria documental do CORA que sustenta o ChatPP."
+    },
+    {
+      "id": "V07",
+      "slug": "parcerias-claudia-passador-mir",
+      "title": "Parcerias que levam a ciência à sociedade",
+      "category": "Depoimentos",
+      "description": "Profa. Dra. Cláudia Souza Passador (USP) e Rogério Rodrigues destacam o compromisso social do CIAP e a parceria internalizada com o Ministério da Igualdade Racial."
+    },
+    {
+      "id": "V08",
+      "slug": "depoimento-vicente-convite-dia2",
+      "title": "CIAP 3 anos e o convite ao III Encontro Nacional",
+      "category": "Depoimentos",
+      "description": "Prof. Dr. Vicente Ferreira analisa o crescimento do centro e apresenta a programação pública de inauguração da sede no Colabora+ (Parque Tecnológico UFG)."
+    },
+    {
+      "id": "V09",
+      "slug": "comunicacao-swot-especializacao",
+      "title": "Comunicação, planejamento 2027 e formação",
+      "category": "Projetos",
+      "description": "Comunicação estratégica (Denise Ribeiro), dinâmica de planejamento 2027 com Matriz SWOT/GUT e a nova especialização em IA Aplicada às Políticas Públicas."
+    },
+    {
+      "id": "V10",
+      "slug": "cerimonia-homenagens-jannuzzi",
+      "title": "Reconhecimento a quem constrói o CIAP",
+      "category": "Cerimônia",
+      "description": "Cerimônia noturna de homenagens: certificados a Rogério Rodrigues Carvalho e Hugo Ferreira Ginú, Prêmio ChatPP (Hugo Bragheto) e tributo ao Prof. Dr. Paulo Jannuzzi."
+    },
+    {
+      "id": "V11",
+      "slug": "reitora-ufg-premio-futuro",
+      "title": "A UFG, o prêmio e o futuro do CIAP",
+      "category": "Cerimônia",
+      "description": "A Reitora da UFG, Profa. Dra. Sandramara Matias Chaves, destaca o impacto nacional do CIAP, a emoção do 3º Prêmio de Inovação e as conquistas futuras."
+    },
+    {
+      "id": "V12",
+      "slug": "confraternizacao-3-anos",
+      "title": "Confraternização dos 3 anos: música, brindes e equipe",
+      "category": "Bastidores",
+      "description": "Encerramento festivo do Dia 1 com música ao vivo, conversas espontâneas e brindes dos pesquisadores celebrando os três anos do CIAP."
+    }
+  ]
+}

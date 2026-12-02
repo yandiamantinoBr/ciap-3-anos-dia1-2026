@@ -1,0 +1,844 @@
+{
+  "videos": [
+    {
+      "id": "V01",
+      "duration": 94.553,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v01-16x9-hd-com-legendas.mp4",
+              "bytes": 76890213,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "9a5564d22b664eb43bf6275d59d8c9dcec09b995e4812dc8b48af317975a3b1c"
+            },
+            "hd-sem-legendas": {
+              "file": "v01-16x9-hd-sem-legendas.mp4",
+              "bytes": 76812494,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "7c4cac06f92aa10a97374d949a7ae03a5f1862d088fab0591890629892cd09d8"
+            },
+            "leve-com-legendas": {
+              "file": "v01-16x9-leve-com-legendas.mp4",
+              "bytes": 11878421,
+              "width": 1280,
+              "height": 720,
+              "sha256": "7f3cfef29ad593329f6264f5aec8e6f460b08f363d62ed49f00b018c7bad07d6"
+            },
+            "leve-sem-legendas": {
+              "file": "v01-16x9-leve-sem-legendas.mp4",
+              "bytes": 11637129,
+              "width": 1280,
+              "height": 720,
+              "sha256": "160749ab38446ba1630e7897b4877535d8f8b694a8eebf2c8500bc42ed47d296"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v01-9x16-hd-com-legendas.mp4",
+              "bytes": 108902298,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "c8ec80182fb0605c8e652296dc547a44ffb13e9429223b9a40b97f7ae476f66e"
+            },
+            "hd-sem-legendas": {
+              "file": "v01-9x16-hd-sem-legendas.mp4",
+              "bytes": 108786969,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "94786ea4b4a50cc2fc8fd544d729b9a94c3527a0c0fbe561c3253475cbeb81d0"
+            },
+            "leve-com-legendas": {
+              "file": "v01-9x16-leve-com-legendas.mp4",
+              "bytes": 11866072,
+              "width": 720,
+              "height": 1280,
+              "sha256": "2ec030eaf79782d0abd88c788d502e579f07c0d52a83a2ac6c2da23d92034783"
+            },
+            "leve-sem-legendas": {
+              "file": "v01-9x16-leve-sem-legendas.mp4",
+              "bytes": 11597037,
+              "width": 720,
+              "height": 1280,
+              "sha256": "e8b0512a73ca076070d10344cd37569e77fa5bf0ed5398dbf169ea328eaa1b57"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V02",
+      "duration": 34.034,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v02-16x9-hd-com-legendas.mp4",
+              "bytes": 30754818,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "2ae05b06c62a4bf4ba1d66efddbe2ee25b9598f458c5e93b6d5f48d0e9fd5617"
+            },
+            "hd-sem-legendas": {
+              "file": "v02-16x9-hd-sem-legendas.mp4",
+              "bytes": 30754818,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "2ae05b06c62a4bf4ba1d66efddbe2ee25b9598f458c5e93b6d5f48d0e9fd5617"
+            },
+            "leve-com-legendas": {
+              "file": "v02-16x9-leve-com-legendas.mp4",
+              "bytes": 5437655,
+              "width": 1280,
+              "height": 720,
+              "sha256": "c0f5722a1e95ca692a6095d6dcb23aaa13cdc5d52b84b67e454138a8fdb1fc01"
+            },
+            "leve-sem-legendas": {
+              "file": "v02-16x9-leve-sem-legendas.mp4",
+              "bytes": 5461944,
+              "width": 1280,
+              "height": 720,
+              "sha256": "603687f9349960ff53fe126acd32482c2b558be229445e2e1aeac71288080e14"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v02-9x16-hd-com-legendas.mp4",
+              "bytes": 33722283,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "a10152f789369dbc7eba3665f6da07ea79515906b56b39c644af3c4508e45bea"
+            },
+            "hd-sem-legendas": {
+              "file": "v02-9x16-hd-sem-legendas.mp4",
+              "bytes": 33722283,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "a10152f789369dbc7eba3665f6da07ea79515906b56b39c644af3c4508e45bea"
+            },
+            "leve-com-legendas": {
+              "file": "v02-9x16-leve-com-legendas.mp4",
+              "bytes": 4754664,
+              "width": 720,
+              "height": 1280,
+              "sha256": "414cde429417b66fda23569e42acde9c5a05e53dd56e9426344506e30e46c173"
+            },
+            "leve-sem-legendas": {
+              "file": "v02-9x16-leve-sem-legendas.mp4",
+              "bytes": 4776863,
+              "width": 720,
+              "height": 1280,
+              "sha256": "2f338efbeb127602e775e59ca6e31e1684971b187734b9c3848110fa77368463"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V03",
+      "duration": 64.481,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v03-16x9-hd-com-legendas.mp4",
+              "bytes": 29127948,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "713b5609259160a690e3a57a451e58432ac533e49caee3e57828fc65e01ebcfd"
+            },
+            "hd-sem-legendas": {
+              "file": "v03-16x9-hd-sem-legendas.mp4",
+              "bytes": 28697830,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "f3a59b2084905be4b5e1f6a33e08a44985ccf3c4f264dd3948259e55cf17e222"
+            },
+            "leve-com-legendas": {
+              "file": "v03-16x9-leve-com-legendas.mp4",
+              "bytes": 5971211,
+              "width": 1280,
+              "height": 720,
+              "sha256": "77dad6e6de17b731682c63bf4a5282de9157fdfd327a57e62e7be1e15ec2db7f"
+            },
+            "leve-sem-legendas": {
+              "file": "v03-16x9-leve-sem-legendas.mp4",
+              "bytes": 5784061,
+              "width": 1280,
+              "height": 720,
+              "sha256": "8af5392f893a95cc7cbc72de32c42ed493647175d2377adbe4f691001cb5acbd"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v03-9x16-hd-com-legendas.mp4",
+              "bytes": 35099691,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "1331dd46ac98dccf77ccd1155469b01d5a2b783e677f3304cbf6c85d148758a0"
+            },
+            "hd-sem-legendas": {
+              "file": "v03-9x16-hd-sem-legendas.mp4",
+              "bytes": 34616482,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "aae3ee46c5c4d05675ff8cb48973d4d59da37c782626d1f6f8db42a738302d83"
+            },
+            "leve-com-legendas": {
+              "file": "v03-9x16-leve-com-legendas.mp4",
+              "bytes": 6978146,
+              "width": 720,
+              "height": 1280,
+              "sha256": "cef35e5caf05cdb1df9648253533ea6e436dde2ed54259a046f2c82788b7906a"
+            },
+            "leve-sem-legendas": {
+              "file": "v03-9x16-leve-sem-legendas.mp4",
+              "bytes": 6784758,
+              "width": 720,
+              "height": 1280,
+              "sha256": "5b116bd499d90f80b321fb2e2ee2d268d3afa1a4aa1d5a13006a60008af75ffe"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V04",
+      "duration": 52.97,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v04-16x9-hd-com-legendas.mp4",
+              "bytes": 41298851,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "dc58714738880c34f1c00510ef5f7d00b8cefc83246777f7c94520e64854f4b3"
+            },
+            "hd-sem-legendas": {
+              "file": "v04-16x9-hd-sem-legendas.mp4",
+              "bytes": 41005870,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "77e3c90804209aa0222d9aebcdb52c97e172af4d9ac8affe6b1e7d6a934603fe"
+            },
+            "leve-com-legendas": {
+              "file": "v04-16x9-leve-com-legendas.mp4",
+              "bytes": 5952568,
+              "width": 1280,
+              "height": 720,
+              "sha256": "f525e85f77f265d4a66a1f428989f7e76b48e07cddcd71dd1318ae63cad66fd5"
+            },
+            "leve-sem-legendas": {
+              "file": "v04-16x9-leve-sem-legendas.mp4",
+              "bytes": 5677536,
+              "width": 1280,
+              "height": 720,
+              "sha256": "9c94522d50652c934920ef055b7798ccd8bed09af2e4b9c491840fc0e8370818"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v04-9x16-hd-com-legendas.mp4",
+              "bytes": 57359291,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "9a958332cc0225922a67ebe61f74a6ab74db7585a478d8b2898b0875c380387f"
+            },
+            "hd-sem-legendas": {
+              "file": "v04-9x16-hd-sem-legendas.mp4",
+              "bytes": 57739453,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "96c1544dffdf65b447ebe98fe398af6e8e2e8164085664b3e292fc65a8896e7c"
+            },
+            "leve-com-legendas": {
+              "file": "v04-9x16-leve-com-legendas.mp4",
+              "bytes": 5830387,
+              "width": 720,
+              "height": 1280,
+              "sha256": "08ffc99b7a353df7ebc5016adcb943b30fb1395dcb7b8ee18a216641980ab54c"
+            },
+            "leve-sem-legendas": {
+              "file": "v04-9x16-leve-sem-legendas.mp4",
+              "bytes": 5581499,
+              "width": 720,
+              "height": 1280,
+              "sha256": "b19984bece6a1a9aba609894a5b0afd8b2d1a868a5f9da74c75cacffdbdd9c14"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V05",
+      "duration": 60.727,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v05-16x9-hd-com-legendas.mp4",
+              "bytes": 36904378,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "12225364379ce3f0d0e52d404544c68b2048f74bd284a35ab195879522e093e1"
+            },
+            "hd-sem-legendas": {
+              "file": "v05-16x9-hd-sem-legendas.mp4",
+              "bytes": 36931854,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "6f8cbd8221c4eef8ea787c32745a9c9ed46056572c84a924ff2ac3bc68051cf9"
+            },
+            "leve-com-legendas": {
+              "file": "v05-16x9-leve-com-legendas.mp4",
+              "bytes": 6189363,
+              "width": 1280,
+              "height": 720,
+              "sha256": "2ee8e75955d854a5ea521d05aedb0349ad8054e1c1605edafb6b17e3db460e49"
+            },
+            "leve-sem-legendas": {
+              "file": "v05-16x9-leve-sem-legendas.mp4",
+              "bytes": 6033309,
+              "width": 1280,
+              "height": 720,
+              "sha256": "eaf3ac7628005f620df884ac78448f0aaef0e21c177bbefa83e5bb25558f9b05"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v05-9x16-hd-com-legendas.mp4",
+              "bytes": 46454248,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "8ce929ae7f4ea3167902e9f0b12d820ccdf2cd499cdca2aba8dd1c8a525ce2f2"
+            },
+            "hd-sem-legendas": {
+              "file": "v05-9x16-hd-sem-legendas.mp4",
+              "bytes": 46678350,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "7b0ab343681fdfeb257145110e0548d0f9b0ebd86a290977154c33a0dfffc4f5"
+            },
+            "leve-com-legendas": {
+              "file": "v05-9x16-leve-com-legendas.mp4",
+              "bytes": 5286411,
+              "width": 720,
+              "height": 1280,
+              "sha256": "64cabc8ac670d2c6a01f46817e5f71ab09b1ce1f2c9a1303530e5304d2b7682d"
+            },
+            "leve-sem-legendas": {
+              "file": "v05-9x16-leve-sem-legendas.mp4",
+              "bytes": 5131570,
+              "width": 720,
+              "height": 1280,
+              "sha256": "1dc99a266324dd8a652ac7b9361152d4103b33d4d1b2673a5c6cfab2ffe4db79"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V06",
+      "duration": 47.714,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v06-16x9-hd-com-legendas.mp4",
+              "bytes": 35605330,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "23ba32fe61f5ab8483871de0b475288c097f038d83539b930414e4506c4ce58c"
+            },
+            "hd-sem-legendas": {
+              "file": "v06-16x9-hd-sem-legendas.mp4",
+              "bytes": 35647295,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "811bf6e86d3a9bc75fc020b4919f917d3d53701b440f66a37e05f336de45270c"
+            },
+            "leve-com-legendas": {
+              "file": "v06-16x9-leve-com-legendas.mp4",
+              "bytes": 5237241,
+              "width": 1280,
+              "height": 720,
+              "sha256": "acf0447fa66b41072a036c31ae5cd28569eb6a721f84ddf302864941c94b1f34"
+            },
+            "leve-sem-legendas": {
+              "file": "v06-16x9-leve-sem-legendas.mp4",
+              "bytes": 5110636,
+              "width": 1280,
+              "height": 720,
+              "sha256": "825e84ffea6349f75e27fd441c03ab40c7757f97195d52871ccf66a463624b07"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v06-9x16-hd-com-legendas.mp4",
+              "bytes": 31108194,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "2b0d4198b0d2a7f10e7ac2de8685483dc6c99f4a5594d45dddb4a5fb0a8d2ad6"
+            },
+            "hd-sem-legendas": {
+              "file": "v06-9x16-hd-sem-legendas.mp4",
+              "bytes": 31171030,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "a77e7ce3e2a3b51cacaf7735058fe7a1fc16d3658ad5dd1f3bff224fed779692"
+            },
+            "leve-com-legendas": {
+              "file": "v06-9x16-leve-com-legendas.mp4",
+              "bytes": 3994284,
+              "width": 720,
+              "height": 1280,
+              "sha256": "d570f3fc3f480fd0e1b10c814dea936bab0200e62f5d730c2f9b53676a1f3d57"
+            },
+            "leve-sem-legendas": {
+              "file": "v06-9x16-leve-sem-legendas.mp4",
+              "bytes": 3817234,
+              "width": 720,
+              "height": 1280,
+              "sha256": "b4566ca96a81d9affddbd3e45bbd5cbe0ffdc82e9eaefe9b1cd6295a46595b9c"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V07",
+      "duration": 45.379,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v07-16x9-hd-com-legendas.mp4",
+              "bytes": 42247576,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "97405326e11f4cd9a3a81aa09a189851706b7323f58eeadeca01a8d3e58d2c98"
+            },
+            "hd-sem-legendas": {
+              "file": "v07-16x9-hd-sem-legendas.mp4",
+              "bytes": 42139914,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "3756e9a31db1bea2bc3a71562a829ac8baef6c298205fc59b7f99d9a774a9e2b"
+            },
+            "leve-com-legendas": {
+              "file": "v07-16x9-leve-com-legendas.mp4",
+              "bytes": 6834163,
+              "width": 1280,
+              "height": 720,
+              "sha256": "b879fa45e14c4753159c3829dbbb6e80ab02658b7bf0578f4dbc8dad96f6cd1a"
+            },
+            "leve-sem-legendas": {
+              "file": "v07-16x9-leve-sem-legendas.mp4",
+              "bytes": 6693334,
+              "width": 1280,
+              "height": 720,
+              "sha256": "73140309aaca18314bd5eac8ac403238b0eae77a72be1d941b8cc7d1b29ee6c3"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v07-9x16-hd-com-legendas.mp4",
+              "bytes": 51156120,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "2fa011b9cc7402cb5afb112abf374cabf49a7453f49c6aac7c16320f96b6aa7b"
+            },
+            "hd-sem-legendas": {
+              "file": "v07-9x16-hd-sem-legendas.mp4",
+              "bytes": 51176079,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "f585d65beae79ebe03960a03b3d3085e684c10ae5185c728dfd3e87a62508929"
+            },
+            "leve-com-legendas": {
+              "file": "v07-9x16-leve-com-legendas.mp4",
+              "bytes": 6321068,
+              "width": 720,
+              "height": 1280,
+              "sha256": "ebf54b4dfd1ec132315f8ebccfa6a4953656a8adc8d811a87eac0f9e9347a1fe"
+            },
+            "leve-sem-legendas": {
+              "file": "v07-9x16-leve-sem-legendas.mp4",
+              "bytes": 6215639,
+              "width": 720,
+              "height": 1280,
+              "sha256": "c053bbaa47f7b8afc688152a4e3ef81c1223833c65142f0689c0a67b657770fc"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V08",
+      "duration": 69.528,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v08-16x9-hd-com-legendas.mp4",
+              "bytes": 53223078,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "b3aa091a996d84aad4c80a35aec60d661e8d6b21351da9f807055235b742b010"
+            },
+            "hd-sem-legendas": {
+              "file": "v08-16x9-hd-sem-legendas.mp4",
+              "bytes": 53176532,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "8a6fa2e2c7cf2647fb67605dfbb8a87834c8cbfe39dac0b8d21b60575f95b999"
+            },
+            "leve-com-legendas": {
+              "file": "v08-16x9-leve-com-legendas.mp4",
+              "bytes": 7527954,
+              "width": 1280,
+              "height": 720,
+              "sha256": "40241f7877bb00231dad0b4c77f50fa1b258f9d2b5c73ae122e107b08983b3b2"
+            },
+            "leve-sem-legendas": {
+              "file": "v08-16x9-leve-sem-legendas.mp4",
+              "bytes": 7462692,
+              "width": 1280,
+              "height": 720,
+              "sha256": "9ebe94c7fe96d2b09b81a7da5bcacf518e581794595aff266e3f9417e9443066"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v08-9x16-hd-com-legendas.mp4",
+              "bytes": 31200769,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "50c5c9b75bf4cb91f6f24153936851f6be23773f17fdacc40f247e216a1c600d"
+            },
+            "hd-sem-legendas": {
+              "file": "v08-9x16-hd-sem-legendas.mp4",
+              "bytes": 31344917,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "7c052317218ec2266420cf0ae813a87c52c8b8db67902dab667157124eddfa9b"
+            },
+            "leve-com-legendas": {
+              "file": "v08-9x16-leve-com-legendas.mp4",
+              "bytes": 4568414,
+              "width": 720,
+              "height": 1280,
+              "sha256": "2546ee1bae48bdf6b9c1708f6f11f0f7ee12294f5ca5911ea95f4dd7b8ec38ab"
+            },
+            "leve-sem-legendas": {
+              "file": "v08-9x16-leve-sem-legendas.mp4",
+              "bytes": 4459078,
+              "width": 720,
+              "height": 1280,
+              "sha256": "d009636c9fc8b40c6a91065332426bda0f649885f5c22c1aca6348f1cf56f8f8"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V09",
+      "duration": 54.388,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v09-16x9-hd-com-legendas.mp4",
+              "bytes": 52129489,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "ab5a9479ea9cdabb8663ae5ad0dd6c9986f652eb35857e4239e910ed358b9069"
+            },
+            "hd-sem-legendas": {
+              "file": "v09-16x9-hd-sem-legendas.mp4",
+              "bytes": 51944113,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "f2f1f91108adc9c6848572e03863dc608875c4d4109bb3fe0f0fb73a4a4eb89f"
+            },
+            "leve-com-legendas": {
+              "file": "v09-16x9-leve-com-legendas.mp4",
+              "bytes": 8366615,
+              "width": 1280,
+              "height": 720,
+              "sha256": "d78553f6ffcd2b32d860c7006d48a90c0b4301eb42822b6f3de400059bae2f36"
+            },
+            "leve-sem-legendas": {
+              "file": "v09-16x9-leve-sem-legendas.mp4",
+              "bytes": 8126798,
+              "width": 1280,
+              "height": 720,
+              "sha256": "86e4bd46ea328b1c187df473dd02d7544ceda370eb713da9e2f61f442cd87e0f"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v09-9x16-hd-com-legendas.mp4",
+              "bytes": 56992947,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "9d82cc76a2efb943e2fd814da4f989c8017a56740ba25f302fd4d767ba292ff8"
+            },
+            "hd-sem-legendas": {
+              "file": "v09-9x16-hd-sem-legendas.mp4",
+              "bytes": 56865908,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "f38c3f13f62a219b860c445ae684ec978479b393db6a7198e32124012923a2ff"
+            },
+            "leve-com-legendas": {
+              "file": "v09-9x16-leve-com-legendas.mp4",
+              "bytes": 7548020,
+              "width": 720,
+              "height": 1280,
+              "sha256": "91bded6c9635f1c7d733ba071ea6e392805b16adb58b866a94d1a956bfefcc77"
+            },
+            "leve-sem-legendas": {
+              "file": "v09-9x16-leve-sem-legendas.mp4",
+              "bytes": 7319191,
+              "width": 720,
+              "height": 1280,
+              "sha256": "13e663f4338386277a61a3715aaed26cdb212b62c8abd1c0c611a30df8fe9f8f"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V10",
+      "duration": 79.621,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v10-16x9-hd-com-legendas.mp4",
+              "bytes": 70604441,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "4f881ffac6147f6972ff36a1f56ef6fbf20e23a20fa3e5e5b24a77367bf8f4a5"
+            },
+            "hd-sem-legendas": {
+              "file": "v10-16x9-hd-sem-legendas.mp4",
+              "bytes": 70636001,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "00fff0554cb9d3c757b01d2bd1a75adbe4fc729655f81d54d79adc196a7bd0c5"
+            },
+            "leve-com-legendas": {
+              "file": "v10-16x9-leve-com-legendas.mp4",
+              "bytes": 10232391,
+              "width": 1280,
+              "height": 720,
+              "sha256": "a7b33cd3e13da7bc395eaee4fa5c6c711734b43f51468b972da836fe82876795"
+            },
+            "leve-sem-legendas": {
+              "file": "v10-16x9-leve-sem-legendas.mp4",
+              "bytes": 10029604,
+              "width": 1280,
+              "height": 720,
+              "sha256": "db5f139390892b39cf8b5bf2c982cbb9a317ceccef972f493aa659655a8c67fe"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v10-9x16-hd-com-legendas.mp4",
+              "bytes": 48866560,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "55a78ea8954b1f513d98a47683512e0d47082fb4aa87f200fab7b029bb32f5a1"
+            },
+            "hd-sem-legendas": {
+              "file": "v10-9x16-hd-sem-legendas.mp4",
+              "bytes": 48827518,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "477ea6213f424a76bbf34756a1c5607a742973c022fecd4a249f9284cf49bb6b"
+            },
+            "leve-com-legendas": {
+              "file": "v10-9x16-leve-com-legendas.mp4",
+              "bytes": 6938157,
+              "width": 720,
+              "height": 1280,
+              "sha256": "984f8b2a5bc5f0857781304c8ed57475c1622f4473a70b7622f99cbaf5509550"
+            },
+            "leve-sem-legendas": {
+              "file": "v10-9x16-leve-sem-legendas.mp4",
+              "bytes": 6835301,
+              "width": 720,
+              "height": 1280,
+              "sha256": "316189f337e07bd712fbdc81013423a07dd35ead8f64b2b63ecfd7cdd55cf8da"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V11",
+      "duration": 57.849,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v11-16x9-hd-com-legendas.mp4",
+              "bytes": 43894047,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "b00c486af0d38465ba9bf1fb1fe3e4085b134d149d32b0485c8adcceb957fee8"
+            },
+            "hd-sem-legendas": {
+              "file": "v11-16x9-hd-sem-legendas.mp4",
+              "bytes": 43827941,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "ed92e355d3f94408f7e62d5f04e5758c7ecf0138c8ecc071f417b1cacc417aca"
+            },
+            "leve-com-legendas": {
+              "file": "v11-16x9-leve-com-legendas.mp4",
+              "bytes": 6070226,
+              "width": 1280,
+              "height": 720,
+              "sha256": "6c0a8825ea4e72f0f973ed650973ed86df3008664473236227e4d7fdea9342b3"
+            },
+            "leve-sem-legendas": {
+              "file": "v11-16x9-leve-sem-legendas.mp4",
+              "bytes": 5987374,
+              "width": 1280,
+              "height": 720,
+              "sha256": "66c02bc4d95d046195d5edab9a8a78d1ed4f0bd391a9528dd827bae43b1bf8cd"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v11-9x16-hd-com-legendas.mp4",
+              "bytes": 52291092,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "1fc863c0ba536804ac20fd6f5f1e857555bda0340542ab6ba1090ebbeb93565e"
+            },
+            "hd-sem-legendas": {
+              "file": "v11-9x16-hd-sem-legendas.mp4",
+              "bytes": 52283306,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "9c61214ada03b7dbe0bcfaf1559ece1df6872c3445ea145c0fb4e302a581602d"
+            },
+            "leve-com-legendas": {
+              "file": "v11-9x16-leve-com-legendas.mp4",
+              "bytes": 4770914,
+              "width": 720,
+              "height": 1280,
+              "sha256": "a506e6021ca96e3bd71743827cb7020a78371ae4185c99fcc49a1c0d9184b595"
+            },
+            "leve-sem-legendas": {
+              "file": "v11-9x16-leve-sem-legendas.mp4",
+              "bytes": 4718004,
+              "width": 720,
+              "height": 1280,
+              "sha256": "e03ae6f864d09f9f9e4cfcd2c167e1d023586a22ca009eff7fcb274b08ac5cde"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "V12",
+      "duration": 42.793,
+      "formats": {
+        "16x9": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v12-16x9-hd-com-legendas.mp4",
+              "bytes": 40434199,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "2700a018bfd29de4693807d805fc61682b6477f8e17876d6871779737fe1a027"
+            },
+            "hd-sem-legendas": {
+              "file": "v12-16x9-hd-sem-legendas.mp4",
+              "bytes": 40434199,
+              "width": 1920,
+              "height": 1080,
+              "sha256": "2700a018bfd29de4693807d805fc61682b6477f8e17876d6871779737fe1a027"
+            },
+            "leve-com-legendas": {
+              "file": "v12-16x9-leve-com-legendas.mp4",
+              "bytes": 7584390,
+              "width": 1280,
+              "height": 720,
+              "sha256": "971560004714e779d599c8327d7f6a3085f4424931e30aa26b40843cbfa85c9e"
+            },
+            "leve-sem-legendas": {
+              "file": "v12-16x9-leve-sem-legendas.mp4",
+              "bytes": 7585735,
+              "width": 1280,
+              "height": 720,
+              "sha256": "279abba89e9a9320cbeabe896cdb48d88597cc210dabca2009bcac28bf3361f6"
+            }
+          }
+        },
+        "9x16": {
+          "variants": {
+            "hd-com-legendas": {
+              "file": "v12-9x16-hd-com-legendas.mp4",
+              "bytes": 27078524,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "9aef00e68d27ce97432e210904a98c2d962311bcf5737b8d1498f3a9538be755"
+            },
+            "hd-sem-legendas": {
+              "file": "v12-9x16-hd-sem-legendas.mp4",
+              "bytes": 27078524,
+              "width": 1080,
+              "height": 1920,
+              "sha256": "9aef00e68d27ce97432e210904a98c2d962311bcf5737b8d1498f3a9538be755"
+            },
+            "leve-com-legendas": {
+              "file": "v12-9x16-leve-com-legendas.mp4",
+              "bytes": 5704970,
+              "width": 720,
+              "height": 1280,
+              "sha256": "125ec93ce15316f80a6acbe3fd149760faeb9c4510259dbed980400bcf1af2db"
+            },
+            "leve-sem-legendas": {
+              "file": "v12-9x16-leve-sem-legendas.mp4",
+              "bytes": 5709837,
+              "width": 720,
+              "height": 1280,
+              "sha256": "00d251f8b02c29c8f03fe571dc0e1c433043a414c70adf244b1a4e2313cb4579"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
