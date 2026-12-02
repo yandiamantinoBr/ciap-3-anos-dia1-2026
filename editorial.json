@@ -57,6 +57,26 @@
     "description": "Conversas do CIAP com quem formula e executa políticas públicas. Conheça os episódios e os territórios retratados pelo podcast.",
     "coverAlt": "Microfone ilustrado e marca do podcast Vozes da Gestão Pública."
   },
+  "photoAlbums": [
+    {
+      "day": "Dia 1 · 01/12/2026",
+      "title": "Álbum completo no Google Fotos — Dia 1",
+      "description": "Todas as 1.053 fotografias tratadas da cobertura do primeiro dia (reunião interna, apresentações, cerimônia com a Reitoria e confraternização).",
+      "url": "https://photos.app.goo.gl/fvQ7XYrvGYhBKdBc7",
+      "cta": "Abrir álbum completo do Dia 1 (1.053 fotos)",
+      "count": 1053,
+      "available": true
+    },
+    {
+      "day": "Dia 2 · 02/12/2026",
+      "title": "Álbum completo no Google Fotos — Dia 2",
+      "description": "Programação pública no Colabora+ (Parque Tecnológico UFG) — álbum oficial em preparação e vinculação.",
+      "url": "",
+      "cta": "Álbum do Dia 2 em publicação",
+      "count": null,
+      "available": false
+    }
+  ],
   "episodes": [
     {
       "id": "V01",

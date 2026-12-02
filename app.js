@@ -119,9 +119,22 @@
 
   function photoGallery() {
     const photos = galeria.photos || [];
-    if (!photos.length) return '';
+    const albums = data.photoAlbums || [];
+    if (!photos.length && !albums.length) return '';
+    const albumCards = albums.length ? '<div class="album-grid" aria-label="Álbuns completos no Google Fotos">' +
+      albums.map(a => a.url
+        ? '<a class="album-card album-live" href="' + attrUrl(a.url) + '" target="_blank" rel="noopener noreferrer">' +
+          '<div class="album-meta"><span class="album-day">' + esc(a.day) + '</span>' +
+          (a.count ? '<span class="album-badge">' + new Intl.NumberFormat('pt-BR').format(a.count) + ' fotos</span>' : '') + '</div>' +
+          '<h3>' + esc(a.title) + '</h3><p>' + esc(a.description) + '</p>' +
+          '<span class="album-cta">' + esc(a.cta || 'Abrir álbum no Google Fotos') + ' ' + icon('external') + '</span></a>'
+        : '<div class="album-card album-soon" aria-disabled="true">' +
+          '<div class="album-meta"><span class="album-day">' + esc(a.day) + '</span><span class="album-badge soon">Em breve</span></div>' +
+          '<h3>' + esc(a.title) + '</h3><p>' + esc(a.description) + '</p>' +
+          '<span class="album-cta muted">' + esc(a.cta || 'Álbum em publicação') + '</span></div>'
+      ).join('') + '</div>' : '';
     const cats = ['Todas', 'Destaques', 'Planejamento', 'Projetos', 'Cerimônia & Reitoria', 'Coletivas', 'Confraternização', 'Bastidores', 'Cortes 4:5'];
-    const tabs = '<div class="filters" role="group" aria-label="Filtrar fotos por momento">' +
+    const tabs = '<div class="filters" role="group" aria-label="Filtrar destaques por momento">' +
       cats.map((c, i) => '<button class="filter photo-filter" type="button" data-pfilter="' + esc(i ? c : '') + '" aria-pressed="' + String(i === 0) + '">' + esc(c) + '</button>').join('') + '</div>';
     const zips = Object.values(galeria.zips || {}).map(z =>
       '<a class="zip-btn" href="' + attrUrl(z.url) + '" download>' + icon('download') + esc(z.label) + ' <small>' + sizeOf(z.bytes) + '</small></a>'
@@ -133,9 +146,12 @@
       '<span class="photo-overlay">' + esc(p.title) + (p.time ? '<small>' + esc(p.time) + '</small>' : '') + '</span></button>'
     ).join('');
     return '<section class="photos-section" id="fotos" aria-labelledby="photos-title"><div class="catalog-top"><div class="section-naming">' +
-      '<p class="eyebrow section-kicker"><span class="bar"></span>Acervo fotográfico · Gate 3 aprovado</p><h2 id="photos-title">Galeria de fotos<span class="count" id="photo-count">' + photos.length + '</span></h2></div>' + tabs + '</div>' +
+      '<p class="eyebrow section-kicker"><span class="bar"></span>Acervo fotográfico · Cobertura oficial</p><h2 id="photos-title">Galeria de fotos<span class="count" id="photo-count">' + photos.length + '</span></h2></div>' + tabs + '</div>' +
+      albumCards +
       (zips ? '<div class="zip-bar" aria-label="Pacotes em alta resolução">' + zips + '</div>' : '') +
-      '<div class="photo-grid" id="photo-grid">' + items + '</div><p class="sr" id="photo-status" role="status"></p></section>';
+      '<div class="photo-grid" id="photo-grid">' + items + '</div>' +
+      '<nav class="photo-pager" id="photo-pager" aria-label="Paginação da galeria de fotos"></nav>' +
+      '<p class="sr" id="photo-status" role="status"></p></section>';
   }
 
   function externalLink(item, cls = '') {
@@ -148,7 +164,7 @@
     const podcast = !v.url ? '' : '<aside class="podcast" aria-labelledby="podcast-title"><div class="podcast-copy"><p class="eyebrow podcast-kicker">' +
       icon('mic') + 'Podcast</p><h2 id="podcast-title">Vozes da Gestão Pública</h2><p>' +
       esc(v.description || '') + '</p><a class="podcast-link" href="' + attrUrl(v.url) + '" target="_blank" rel="noopener noreferrer">Conheça o podcast ' + icon('external') + '</a></div>' +
-      (v.image ? '<img class="podcast-art" src="' + attrUrl(v.image) + '" alt="' + esc(v.coverAlt || '') + '" loading="lazy" decoding="async">' : '') + '</aside>';
+      (v.image ? '<a class="podcast-art-link" href="' + attrUrl(v.url) + '" target="_blank" rel="noopener noreferrer" aria-label="Abrir site do podcast Vozes da Gestão Pública"><img class="podcast-art" src="' + attrUrl(v.image) + '" alt="' + esc(v.coverAlt || '') + '" loading="lazy" decoding="async"></a>' : '') + '</aside>';
     const institutions = (data.institutions || []).map(institution => '<section class="foot-links"><h3>' +
       esc(institution.name) + '</h3>' + externalLink({ name: 'Site oficial', url: institution.url }) +
       (institution.links || []).map(x => externalLink(x)).join('') + '</section>').join('');
@@ -251,22 +267,66 @@
     document.getElementById('filter-status').textContent = count + (count === 1 ? ' filme exibido.' : ' filmes exibidos.');
   }));
 
-  // Filtros e Lightbox da Galeria Fotográfica
+  // Filtros, Paginação e Lightbox da Galeria Fotográfica
   if (isHome && (galeria.photos || []).length) {
-    let visibleIdx = galeria.photos.map((_, i) => i);
+    const PAGE_SIZE = 12;
+    let currentFilter = '';
+    let currentPage = 1;
+    let showAll = false;
+    let visibleIdx = [];
     let activePos = 0;
-    document.querySelectorAll('.photo-filter').forEach(btn => btn.addEventListener('click', () => {
-      const chosen = btn.dataset.pfilter;
-      document.querySelectorAll('.photo-filter').forEach(el => el.setAttribute('aria-pressed', String(el === btn)));
+    const allCards = [...document.querySelectorAll('.photo-card')];
+    const pagerEl = document.getElementById('photo-pager');
+
+    function applyPhotoView() {
       visibleIdx = [];
-      document.querySelectorAll('.photo-card').forEach((cardEl, idx) => {
-        const show = !chosen || (chosen === 'Destaques' ? cardEl.dataset.ptier === 'destaque' : cardEl.dataset.pcat === chosen);
-        cardEl.hidden = !show;
-        if (show) visibleIdx.push(idx);
+      allCards.forEach((cardEl, idx) => {
+        const match = !currentFilter
+          ? cardEl.dataset.ptier !== 'social4x5'
+          : (currentFilter === 'Destaques' ? cardEl.dataset.ptier === 'destaque' : cardEl.dataset.pcat === currentFilter);
+        if (match) visibleIdx.push(idx);
       });
-      document.getElementById('photo-count').textContent = visibleIdx.length;
-      document.getElementById('photo-status').textContent = visibleIdx.length + ' fotos exibidas.';
+      const total = visibleIdx.length;
+      const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const start = showAll ? 0 : (currentPage - 1) * PAGE_SIZE;
+      const end = showAll ? total : start + PAGE_SIZE;
+      const pageSet = new Set(visibleIdx.slice(start, end));
+      allCards.forEach((cardEl, idx) => { cardEl.hidden = !pageSet.has(idx); });
+      document.getElementById('photo-count').textContent = total;
+      document.getElementById('photo-status').textContent = total + ' fotos encontradas (página ' + currentPage + ' de ' + totalPages + ').';
+      if (!pagerEl) return;
+      if (total <= PAGE_SIZE) { pagerEl.innerHTML = ''; return; }
+      if (showAll) {
+        pagerEl.innerHTML = '<button type="button" class="pager-btn" data-pact="collapse">Voltar à paginação (12 por página)</button>';
+        return;
+      }
+      pagerEl.innerHTML =
+        '<button type="button" class="pager-btn" data-pact="prev"' + (currentPage <= 1 ? ' disabled' : '') + '>' + icon('prev') + ' Anterior</button>' +
+        '<span class="pager-info">Página ' + currentPage + ' de ' + totalPages + ' · ' + pageSet.size + ' de ' + total + ' fotos</span>' +
+        '<button type="button" class="pager-btn" data-pact="next"' + (currentPage >= totalPages ? ' disabled' : '') + '>Próxima ' + icon('next') + '</button>' +
+        '<button type="button" class="pager-btn ghost" data-pact="all">Ver todas (' + total + ')</button>';
+    }
+
+    document.querySelectorAll('.photo-filter').forEach(btn => btn.addEventListener('click', () => {
+      currentFilter = btn.dataset.pfilter;
+      currentPage = 1;
+      showAll = false;
+      document.querySelectorAll('.photo-filter').forEach(el => el.setAttribute('aria-pressed', String(el === btn)));
+      applyPhotoView();
     }));
+    pagerEl?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-pact]');
+      if (!btn || btn.disabled) return;
+      const act = btn.dataset.pact;
+      if (act === 'prev') currentPage = Math.max(1, currentPage - 1);
+      else if (act === 'next') currentPage += 1;
+      else if (act === 'all') showAll = true;
+      else if (act === 'collapse') { showAll = false; currentPage = 1; }
+      applyPhotoView();
+      document.getElementById('fotos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    applyPhotoView();
 
     const lb = document.createElement('div');
     lb.className = 'lightbox';
