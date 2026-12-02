@@ -1,0 +1,62 @@
+1
+00:00:00,000 --> 00:00:03,600
+Olá, meu nome é Vicente Rocha,
+sou vice-diretor do CIAP,
+
+2
+00:00:03,650 --> 00:00:08,200
+aqui da Universidade Federal de Goiás.
+
+3
+00:00:08,342 --> 00:00:15,792
+Neste primeiro dia estamos promovendo
+uma integração e apresentação de projetos,
+
+4
+00:00:15,933 --> 00:00:23,533
+aplicações que desenvolvemos,
+tudo voltado a demandas do setor público.
+
+5
+00:00:23,690 --> 00:00:29,390
+A gente vê o quão fortalecido
+está esse centro de pesquisa,
+
+6
+00:00:29,440 --> 00:00:32,240
+com pesquisadores de vários estados
+
+7
+00:00:32,324 --> 00:00:36,674
+e da própria UFG.
+
+8
+00:00:36,828 --> 00:00:42,878
+Gostaria de aproveitar a oportunidade
+e convidar todos os colegas
+
+9
+00:00:43,043 --> 00:00:48,893
+a participar amanhã do evento público,
+no segundo dia do III Encontro,
+
+10
+00:00:49,049 --> 00:00:53,399
+com abertura a partir das 9 horas
+
+11
+00:00:53,553 --> 00:00:57,404
+no bloco do Colabora+,
+
+12
+00:00:57,557 --> 00:01:01,407
+onde fica a sede do CIAP.
+
+13
+00:01:01,561 --> 00:01:05,611
+Aplicações viáveis às
+organizações públicas do Brasil.
+
+14
+00:01:05,774 --> 00:01:09,424
+Muito obrigado.

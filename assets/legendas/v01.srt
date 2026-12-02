@@ -1,0 +1,101 @@
+1
+00:00:00,000 --> 00:00:03,000
+Três anos de trabalho e a gente chega aqui
+
+2
+00:00:03,050 --> 00:00:06,050
+com tanta gente interessante.
+
+3
+00:00:06,215 --> 00:00:10,065
+Eu acho que o CIAP tem esse espírito
+e tem agregado muita gente solidária,
+
+4
+00:00:10,115 --> 00:00:12,161
+muita gente comprometida
+
+5
+00:00:12,221 --> 00:00:13,721
+com a nossa instituição,
+
+6
+00:00:13,771 --> 00:00:17,671
+em primeiro lugar, a UFG.
+
+7
+00:00:17,809 --> 00:00:22,959
+Então, nós vamos começar aqui
+com o balanço de atividades,
+
+8
+00:00:23,065 --> 00:00:26,365
+que vai tomar boa parte do nosso tempo,
+
+9
+00:00:26,485 --> 00:00:30,935
+porque a gente precisa conhecer
+tudo o que nós fazemos.
+
+10
+00:00:31,073 --> 00:00:33,673
+Somos muitos desenvolvendo muitos projetos
+
+11
+00:00:33,742 --> 00:00:36,292
+para a produção coletiva.
+
+12
+00:00:36,453 --> 00:00:40,403
+E eu vim falar um pouco
+da frente que eu coordeno, o GeraPP,
+
+13
+00:00:40,453 --> 00:00:43,603
+junto aos municípios, com oficinas
+
+14
+00:00:43,669 --> 00:00:45,869
+que mapeiam boas práticas
+
+15
+00:00:45,919 --> 00:00:50,019
+na gestão municipal.
+
+16
+00:00:50,175 --> 00:00:53,975
+Para que a gente possa subir
+esses relatórios consolidados
+
+17
+00:00:54,179 --> 00:00:57,629
+para a nossa inteligência artificial:
+o ChatPP.
+
+18
+00:00:57,766 --> 00:01:02,616
+E a minha equipe é responsável
+pela curadoria do ChatPP,
+
+19
+00:01:02,729 --> 00:01:05,629
+curadoria da base de dados do CORA,
+
+20
+00:01:05,732 --> 00:01:08,482
+que alimenta o ChatPP.
+
+21
+00:01:08,569 --> 00:01:14,319
+Dada a importância e o papel
+de tudo o que o CIAP tem realizado,
+
+22
+00:01:14,408 --> 00:01:19,908
+que é fundamental não só
+para a Universidade Federal de Goiás,
+
+23
+00:01:19,997 --> 00:01:26,447
+mas para as políticas públicas
+no nosso estado e no nosso país.

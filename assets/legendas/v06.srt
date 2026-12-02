@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:04,900
+Olá, meu nome é Daiane, sou professora
+da UFG, Câmpus Cidade Ocidental,
+
+2
+00:00:04,950 --> 00:00:06,738
+e pesquisadora do CIAP
+
+3
+00:00:06,798 --> 00:00:11,948
+no primeiro dia do III Encontro Nacional.
+
+4
+00:00:12,095 --> 00:00:16,445
+Hoje é dedicado a uma reunião interna.
+
+5
+00:00:16,600 --> 00:00:21,950
+Então, cada equipe tem mostrado
+a evolução do seu trabalho.
+
+6
+00:00:22,105 --> 00:00:27,005
+E a minha equipe é responsável
+pela curadoria do ChatPP,
+
+7
+00:00:27,110 --> 00:00:30,010
+curadoria da base de dados do CORA,
+
+8
+00:00:30,113 --> 00:00:32,563
+que alimenta o ChatPP.
+
+9
+00:00:32,699 --> 00:00:37,749
+Gostaria de convidar vocês para amanhã,
+segundo dia do III Encontro Nacional,
+
+10
+00:00:37,913 --> 00:00:42,063
+com diversas palestras sobre políticas públicas
+e inteligência artificial.
+
+11
+00:00:42,209 --> 00:00:47,559
+Contamos com a sua presença.

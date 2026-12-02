@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:04,000
+Olá, eu sou a Cláudia Passador,
+
+2
+00:00:04,050 --> 00:00:07,750
+professora da Universidade de São Paulo
+e pesquisadora do CIAP.
+
+3
+00:00:07,883 --> 00:00:12,133
+Eu vou apresentar o que está sendo realizado
+
+4
+00:00:12,262 --> 00:00:15,712
+em parceria entre o CIAP e o MIR.
+
+5
+00:00:15,762 --> 00:00:18,012
+Sempre uma alegria estar no CIAP.
+
+6
+00:00:18,143 --> 00:00:23,193
+O que motiva o CIAP é esse compromisso
+com a gestão pública, com o país,
+
+7
+00:00:23,357 --> 00:00:28,457
+e também com a popularização da ciência.
+
+8
+00:00:28,612 --> 00:00:34,062
+Já temos um ambiente internalizado
+na infraestrutura computacional do MIR.
+
+9
+00:00:34,201 --> 00:00:38,251
+Vou estar coordenando um painel às 14h15
+
+10
+00:00:38,413 --> 00:00:45,213
+sobre inteligência artificial e inovação
+em políticas públicas.

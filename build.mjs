@@ -59,6 +59,7 @@ const episodes = editorial.episodes.map(e => {
     posterAlt: alt[e.id],
     posterVertical: '/assets/retratos/' + id + '.webp',
     captionUrl: '/assets/legendas/' + id + '.vtt',
+    captionSrtUrl: '/assets/legendas/' + id + '.srt',
   };
 });
 if (episodes.length !== 12 || new Set(publicFiles.map(a => a.file)).size !== 48) throw new Error('Catálogo incompleto');

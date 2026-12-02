@@ -186,18 +186,22 @@
   }
 
   function specs() {
-    const capRow = current.captionUrl
+    const capSrtRow = current.captionSrtUrl
+      ? '<a class="download-row" id="dl-srt" href="' + attrUrl(current.captionSrtUrl) + '" download><span class="download-icon">' + icon('caption') +
+        '</span><span class="download-name"><b>Legenda (.SRT)</b><small>Trilha sincronizada (incluída no MP4 limpo)</small></span><span class="download-size">.srt</span></a>'
+      : '';
+    const capVttRow = current.captionUrl
       ? '<a class="download-row" id="dl-vtt" href="' + attrUrl(current.captionUrl) + '" download><span class="download-icon">' + icon('caption') +
-        '</span><span class="download-name"><b>Legenda (WebVTT)</b><small>Arquivo de transcrição sincronizada</small></span><span class="download-size">.vtt</span></a>'
+        '</span><span class="download-name"><b>Legenda (.VTT)</b><small>Formato web para player HTML5</small></span><span class="download-size">.vtt</span></a>'
       : '';
     return '<section class="controls-box" aria-labelledby="versions-title"><h2 id="versions-title">Escolha a versão</h2>' +
       '<fieldset><legend>Formato</legend><div class="segments"><button type="button" data-format="16x9">' + icon('landscape') + 'Horizontal <small>16:9</small></button>' +
       '<button type="button" data-format="9x16">' + icon('portrait') + 'Vertical <small>9:16</small></button></div></fieldset>' +
-      '<fieldset><legend>Legendas no vídeo</legend><div class="segments"><button type="button" data-caption="captioned">Com legenda</button><button type="button" data-caption="clean">Sem legenda</button></div></fieldset>' +
-      '<div class="download"><h3>Baixar vídeo</h3><a class="download-row" id="dl-hd" download><span class="download-icon">' + icon('download') +
-      '</span><span class="download-name"><b>Original HD</b><small>MP4 em 1080p</small></span><span class="download-size" id="sz-hd"></span></a>' +
+      '<fieldset><legend>Legendas no vídeo</legend><div class="segments"><button type="button" data-caption="captioned">Fixa no vídeo</button><button type="button" data-caption="clean">Adicionada (player)</button></div></fieldset>' +
+      '<div class="download"><h3>Baixar vídeo e legendas</h3><a class="download-row" id="dl-hd" download><span class="download-icon">' + icon('download') +
+      '</span><span class="download-name"><b>Original HD</b><small>MP4 1080p</small></span><span class="download-size" id="sz-hd"></span></a>' +
       '<a class="download-row" id="dl-light" download><span class="download-icon">' + icon('download') + '</span><span class="download-name"><b>Leve para WhatsApp</b><small>MP4 compactado</small></span><span class="download-size" id="sz-light"></span></a>' +
-      capRow + '</div></section>';
+      capSrtRow + capVttRow + '</div></section>';
   }
 
   function watch() {
@@ -373,8 +377,9 @@
     video.replaceChildren();
     if (caption === 'clean' && current.captionUrl) {
       const track = document.createElement('track');
-      track.kind = 'captions'; track.srclang = 'pt-BR'; track.label = 'Português'; track.src = safeUrl(current.captionUrl);
+      track.kind = 'captions'; track.srclang = 'pt-BR'; track.label = 'Português (Adicionada)'; track.default = true; track.src = safeUrl(current.captionUrl);
       video.append(track);
+      if (video.textTracks?.[0]) video.textTracks[0].mode = 'showing';
     }
     if (setSrc) { video.src = setSrc; video.load(); }
     else { video.removeAttribute('src'); video.load(); byId('video-error').hidden = false; }
