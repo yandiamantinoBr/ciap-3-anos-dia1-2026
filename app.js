@@ -8,6 +8,7 @@
   const episodes = data.episodes || [];
   if (!episodes.length) return;
   const galeria = data.galeria || { photos: [], zips: {} };
+  const crossDay = data.crossDay;
 
   const esc = (value = '') => String(value ?? '').replace(/[&<>"']/g, c =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -82,7 +83,8 @@
     return '<header class="mast"><div class="wrap mast-inner"><a class="identity" href="' + attrUrl(pathHome) + '" aria-label="Galeria audiovisual do CIAP, início">' +
       (logo ? '<img class="ciap-logo" data-brand="ciap" src="' + attrUrl(logo) + '" alt="CIAP">' : '<strong class="ciap-text">CIAP</strong>') +
       '<span class="identity-sep" aria-hidden="true"></span><span class="identity-title">3 Anos · Dia 1</span></a>' +
-      '<nav class="main-nav" aria-label="Navegação principal"><a href="' + attrUrl(pathHome + '#filmes') + '">Filmes</a><a href="' + attrUrl(pathHome + '#fotos') + '">Fotos</a><a href="#sobre">Sobre</a></nav>' +
+      '<nav class="main-nav" aria-label="Navegação principal"><a href="' + attrUrl(pathHome + '#filmes') + '">Filmes</a><a href="' + attrUrl(pathHome + '#fotos') + '">Fotos</a><a href="#sobre">Sobre</a>' +
+      (crossDay ? '<a class="nav-cross-day" data-cross-day="nav" href="' + attrUrl(crossDay.url) + '" aria-label="Cobertura do ' + esc(crossDay.label) + '">' + esc(crossDay.label) + '</a>' : '') + '</nav>' +
       '<button type="button" id="theme" class="theme" aria-label="Alternar tema"></button></div></header>';
   }
 
@@ -96,7 +98,8 @@
       '<p class="hero-story">' + esc(data.heroStory) + '</p>' +
       '<div class="hero-actions"><a class="btn hero-watch" href="' + attrUrl(main.url) + '">' + icon('play') + 'Assistir ao filme 01</a>' +
       '<a class="hero-browse" href="#filmes">Filmes ' + icon('down') + '</a>' +
-      '<a class="hero-browse" href="#fotos">Fotos ' + icon('down') + '</a></div></div>' +
+      '<a class="hero-browse" href="#fotos">Fotos ' + icon('down') + '</a></div>' +
+      (crossDay ? '<a class="hero-browse hero-cross-day" data-cross-day="top" href="' + attrUrl(crossDay.url) + '">Veja a cobertura do ' + esc(crossDay.label) + ' ' + icon('arrow') + '</a>' : '') + '</div>' +
       '<div class="hero-meta">' + icon('pin') + '<span>' + esc(data.heroPlace) + '</span><i></i><time datetime="' + esc(data.heroDateIso) + '">' + esc(data.heroDate) + '</time></div></section>';
   }
 
@@ -170,7 +173,10 @@
       (institution.links || []).map(x => externalLink(x)).join('') + '</section>').join('');
     const author = data.creator || { name: 'Yan Diamantino' };
     const companionLink = data.companion?.url ? '<p style="margin-top:10px">' + externalLink(data.companion) + '</p>' : '';
-    return '<div class="wrap">' + podcast + '</div><footer class="footer" id="sobre"><div class="wrap">' +
+    const nextDay = crossDay ? '<a class="cross-day-cta" data-cross-day="end" href="' + attrUrl(crossDay.url) + '"><div>' +
+      '<p class="eyebrow">' + esc(crossDay.label) + ' · ' + esc(crossDay.date) + '</p>' +
+      '<h2>' + esc(crossDay.title) + '</h2><p>' + esc(crossDay.description) + '</p></div>' + icon('arrow') + '</a>' : '';
+    return '<div class="wrap">' + podcast + '</div><footer class="footer" id="sobre"><div class="wrap">' + nextDay +
       '<div class="foot-grid"><div class="foot-intro"><div class="co-brand">' +
       (data.logos?.ciap ? '<img data-brand="ciap" src="' + attrUrl(data.logos.ciap) + '" alt="CIAP">' : '<b>CIAP</b>') +
       '<span></span>' + (data.logos?.ufg ? '<img data-brand="ufg" src="' + attrUrl(data.logos.ufg) + '" alt="Universidade Federal de Goiás">' : '<b>UFG</b>') +
