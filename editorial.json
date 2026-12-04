@@ -39,6 +39,13 @@
       ]
     }
   ],
+  "crossDay": {
+    "label": "Dia 2",
+    "date": "2 de dezembro de 2026",
+    "title": "Inauguração da sede e programação pública",
+    "description": "Acompanhe a abertura da sede no Colabora+ e os debates sobre inteligência artificial aplicada às políticas públicas.",
+    "url": "https://ciap-3-anos-dia2-2026.vercel.app/"
+  },
   "companion": {
     "name": "3º Prêmio de Inovação (24/11/2026)",
     "url": "https://premio-inovacao-ciap-2026.vercel.app/"

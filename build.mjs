@@ -15,6 +15,7 @@ const galeria = await read('galeria.json');
 const alt = await read('assets/fotos/descricoes.json');
 const origin = editorial.origin;
 const release = editorial.repository + '/releases/download/' + editorial.releaseTag + '/';
+const streamingSource = process.env.MEDIA_FROM_DEPLOYED_SITE === '1' ? origin + '/media/' : release;
 const formats = { '16x9': 'horizontal', '9x16': 'vertical' };
 const modes = { captioned: 'com-legendas', clean: 'sem-legendas' };
 const publicFiles = [];
@@ -93,7 +94,7 @@ async function syncAsset(asset) {
     try {
       if (process.env.MEDIA_SOURCE_DIR) await cp(path.join(process.env.MEDIA_SOURCE_DIR, asset.file), tmp);
       else {
-        const res = await fetch(release + asset.file, { signal: AbortSignal.timeout(120000), headers: { 'User-Agent': 'CIAP-Galeria-Build/1.0' } });
+        const res = await fetch(streamingSource + asset.file, { signal: AbortSignal.timeout(120000), headers: { 'User-Agent': 'CIAP-Galeria-Build/1.0' } });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         await pipeline(Readable.fromWeb(res.body), createWriteStream(tmp));
       }
@@ -159,10 +160,13 @@ async function render(e = null, fmt = '16x9', mode = 'captioned', variant = fals
     : '<video playsinline controls preload="metadata" width="840" poster="' + xml(fmt === '9x16' ? active.posterVertical : active.poster) + '" src="' + xml(video.url) + '"></video><p><a download href="' + xml(video.url) + '">Baixar versão leve</a> · <a href="' + xml(active.media[fmt].hd[mode].url) + '">Baixar em Full HD</a></p>';
   const zipLinks = Object.values(galeriaWithLinks.zips || {}).map(z => '<a href="' + xml(z.url) + '">' + xml(z.label) + '</a>').join(' · ');
   const albumLinks = (editorial.photoAlbums || []).filter(a => a.url).map(a => '<a href="' + xml(a.url) + '">' + xml(a.cta || a.title) + '</a>').join(' · ');
-  const fallback = '<article><h1>' + xml(isHome ? editorial.title : active.title) + '</h1><p>' + xml(description) + '</p>' + feature +
+  const crossDay = editorial.crossDay;
+  const crossLink = (position, label) => '<a data-cross-day="' + position + '" href="' + xml(crossDay.url) + '">' + xml(label) + '</a>';
+  const fallback = '<article><h1>' + xml(isHome ? editorial.title : active.title) + '</h1><p>' + xml(description) + '</p>' +
+    '<p>' + crossLink('top', 'Veja a cobertura do ' + crossDay.label) + '</p>' + feature +
     '<nav aria-label="Vídeos da coleção"><h2>Os 12 vídeos</h2><ol>' + links + '</ol></nav>' +
     '<section id="fotos"><h2>Galeria Fotográfica Oficial</h2><p>' + (albumLinks ? albumLinks + ' · ' : '') + galeria.galeriaCount + ' fotos selecionadas em alta resolução e ' + galeria.social4x5Count + ' cortes 4:5: ' + zipLinks + '</p></section>' +
-    '<footer>' + credits + ' · <a href="' + editorial.vozes.url + '">Vozes da Gestão Pública</a><p>Desenvolvido por <a href="' + editorial.creator.links[0].url + '">Yan Diamantino</a>.</p></footer></article>';
+    '<footer><h2>' + crossLink('end', crossDay.label + ' · ' + crossDay.title) + '</h2><p>' + xml(crossDay.description) + '</p>' + credits + ' · <a href="' + editorial.vozes.url + '">Vozes da Gestão Pública</a><p>Desenvolvido por <a href="' + editorial.creator.links[0].url + '">Yan Diamantino</a>.</p></footer></article>';
   const page = '<!doctype html><html lang="pt-BR" prefix="og: https://ogp.me/ns# video: https://ogp.me/ns/video#"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#101e34"><title>' + xml(title) + '</title>' + meta('name', 'description', description) + '<link rel="canonical" href="' + canonical + '"><link rel="icon" type="image/png" href="/assets/icone.png">' + Object.entries(og).map(([k, v]) => meta('property', k, v)).join('') + Object.entries(xCard).map(([k, v]) => meta('name', k, v)).join('') + '<script type="application/ld+json">' + jsonForHtml({ '@context': 'https://schema.org', ...structured }) + '</script><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/barlow-condensed-700.woff2" crossorigin><link rel="stylesheet" href="/app.css"></head><body><div id="app">' + fallback + '</div><script id="site-data" type="application/json">' + jsonForHtml(site) + '</script><script src="/app.js" defer></script></body></html>';
   const folder = path.join(dist, route.slice(1));
   await mkdir(folder, { recursive: true });
