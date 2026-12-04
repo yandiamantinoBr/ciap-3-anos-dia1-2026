@@ -15,6 +15,7 @@ const galeria = await read('galeria.json');
 const alt = await read('assets/fotos/descricoes.json');
 const origin = editorial.origin;
 const release = editorial.repository + '/releases/download/' + editorial.releaseTag + '/';
+const streamingSource = process.env.MEDIA_FROM_DEPLOYED_SITE === '1' ? origin + '/media/' : release;
 const formats = { '16x9': 'horizontal', '9x16': 'vertical' };
 const modes = { captioned: 'com-legendas', clean: 'sem-legendas' };
 const publicFiles = [];
@@ -93,7 +94,7 @@ async function syncAsset(asset) {
     try {
       if (process.env.MEDIA_SOURCE_DIR) await cp(path.join(process.env.MEDIA_SOURCE_DIR, asset.file), tmp);
       else {
-        const res = await fetch(release + asset.file, { signal: AbortSignal.timeout(120000), headers: { 'User-Agent': 'CIAP-Galeria-Build/1.0' } });
+        const res = await fetch(streamingSource + asset.file, { signal: AbortSignal.timeout(120000), headers: { 'User-Agent': 'CIAP-Galeria-Build/1.0' } });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         await pipeline(Readable.fromWeb(res.body), createWriteStream(tmp));
       }

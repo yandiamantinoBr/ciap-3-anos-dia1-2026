@@ -13,3 +13,5 @@ node build.mjs
 ```
 
 Desenvolvido por **Yan Diamantino** · [CIAP/UFG](https://ciap.org.br/)
+
+Para um deploy editorial enquanto a release de distribuição estiver em atualização, `MEDIA_FROM_DEPLOYED_SITE=1` permite baixar os MP4s leves do site publicado. O build confere tamanho e SHA-256 contra `arquivos.json`.
